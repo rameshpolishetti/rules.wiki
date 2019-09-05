@@ -3,7 +3,8 @@
 2. [Terminology](#Terminology)
 
 ## Introduction
-TBD
+
+
 
 ## Terminology
 ### trigger
