@@ -4,7 +4,7 @@
 
 ## Introduction
 
-
+![Rule High Level Architecture](https://github.com/rameshpolishetti/rules/blob/feature-improve-docs/docs/hl-architecture.jpeg)
 
 ## Terminology
 ### trigger
