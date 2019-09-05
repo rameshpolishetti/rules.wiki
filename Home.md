@@ -6,12 +6,12 @@
 TBD
 
 ## Terminology
-*. trigger
-*. activity
-*. ruleaction
-*. ruleengine
-*. model
-*. rulesession
-*. rule
-*. rule-condition
-*. rule-action
+* trigger
+* activity
+* ruleaction
+* ruleengine
+* model
+* rulesession
+* rule
+* rule-condition
+* rule-action
